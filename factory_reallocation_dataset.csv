@@ -1,0 +1,101 @@
+Factory_ID,Factory_Name,Location,Region,Product,Capacity,Current_Production,Cost_Per_Unit,Demand,Utilization_Target
+F001,New York Plant,New York,NorthEast,Chocolate,11648,4280,5.47,13024,85
+F001,New York Plant,New York,NorthEast,Gummies,15314,7645,5.45,7848,85
+F001,New York Plant,New York,NorthEast,Pretzels,21825,8158,2.62,12164,85
+F001,New York Plant,New York,NorthEast,Nuts,15623,13747,4.91,11515,85
+F001,New York Plant,New York,NorthEast,Candy Mix,21746,11222,4.3,14115,85
+F002,Indiana Plant,Indiana,MidWest,Chocolate,8212,4181,5.29,16149,85
+F002,Indiana Plant,Indiana,MidWest,Gummies,17105,8533,3.36,16029,85
+F002,Indiana Plant,Indiana,MidWest,Pretzels,11349,4731,4.02,16763,85
+F002,Indiana Plant,Indiana,MidWest,Nuts,19270,16635,3.56,6423,85
+F002,Indiana Plant,Indiana,MidWest,Candy Mix,23054,16853,3.0,17403,85
+F003,Texas Plant,Texas,South,Chocolate,10582,8225,3.67,16850,85
+F003,Texas Plant,Texas,South,Gummies,14300,6144,2.68,12467,85
+F003,Texas Plant,Texas,South,Pretzels,17482,7425,5.92,8309,85
+F003,Texas Plant,Texas,South,Nuts,20455,11713,4.31,16954,85
+F003,Texas Plant,Texas,South,Candy Mix,13329,10730,3.92,13748,85
+F004,Florida Plant,Florida,South,Chocolate,10339,8608,5.04,13021,85
+F004,Florida Plant,Florida,South,Gummies,13354,12246,4.02,12196,85
+F004,Florida Plant,Florida,South,Pretzels,18626,7435,3.42,6051,85
+F004,Florida Plant,Florida,South,Nuts,18336,12989,3.57,11913,85
+F004,Florida Plant,Florida,South,Candy Mix,18311,9891,5.12,17964,85
+F005,California Plant,California,West,Chocolate,23035,10402,3.56,13081,85
+F005,California Plant,California,West,Gummies,16609,15390,4.21,18087,85
+F005,California Plant,California,West,Pretzels,19861,10544,6.49,9532,85
+F005,California Plant,California,West,Nuts,24696,16728,2.86,6543,85
+F005,California Plant,California,West,Candy Mix,11592,5309,5.01,18833,85
+F006,Ohio Plant,Ohio,MidWest,Chocolate,10081,6680,4.03,20337,85
+F006,Ohio Plant,Ohio,MidWest,Gummies,16238,14747,5.94,5376,85
+F006,Ohio Plant,Ohio,MidWest,Pretzels,11753,9697,6.04,13743,85
+F006,Ohio Plant,Ohio,MidWest,Nuts,19146,8528,3.67,10182,85
+F006,Ohio Plant,Ohio,MidWest,Candy Mix,22867,8056,6.32,13630,85
+F007,Georgia Plant,Georgia,South,Chocolate,24403,21024,3.21,8486,85
+F007,Georgia Plant,Georgia,South,Gummies,17779,16690,4.53,11517,85
+F007,Georgia Plant,Georgia,South,Pretzels,13008,10678,5.55,5018,85
+F007,Georgia Plant,Georgia,South,Nuts,18621,14522,2.58,16894,85
+F007,Georgia Plant,Georgia,South,Candy Mix,18076,10249,2.73,7580,85
+F008,Pennsylvania Plant,Pennsylvania,NorthEast,Chocolate,10806,9777,4.44,7267,85
+F008,Pennsylvania Plant,Pennsylvania,NorthEast,Gummies,12120,5293,5.14,10410,85
+F008,Pennsylvania Plant,Pennsylvania,NorthEast,Pretzels,16685,14484,5.99,18865,85
+F008,Pennsylvania Plant,Pennsylvania,NorthEast,Nuts,14940,14064,5.52,11591,85
+F008,Pennsylvania Plant,Pennsylvania,NorthEast,Candy Mix,18214,12911,6.48,17236,85
+F009,Illinois Plant,Illinois,MidWest,Chocolate,22355,16303,4.31,13123,85
+F009,Illinois Plant,Illinois,MidWest,Gummies,15362,6425,3.85,12540,85
+F009,Illinois Plant,Illinois,MidWest,Pretzels,15216,5442,2.78,6929,85
+F009,Illinois Plant,Illinois,MidWest,Nuts,15501,6529,6.12,15827,85
+F009,Illinois Plant,Illinois,MidWest,Candy Mix,10321,7823,3.45,20906,85
+F010,Nevada Plant,Nevada,West,Chocolate,15020,14091,3.03,20488,85
+F010,Nevada Plant,Nevada,West,Gummies,15962,13335,5.73,11239,85
+F010,Nevada Plant,Nevada,West,Pretzels,11090,4675,5.14,16609,85
+F010,Nevada Plant,Nevada,West,Nuts,21879,14392,4.37,6775,85
+F010,Nevada Plant,Nevada,West,Candy Mix,11224,4424,4.11,16118,85
+F011,Arizona Plant,Arizona,West,Chocolate,11580,6088,3.27,19700,85
+F011,Arizona Plant,Arizona,West,Gummies,12593,7863,3.23,20159,85
+F011,Arizona Plant,Arizona,West,Pretzels,16185,6899,4.27,8208,85
+F011,Arizona Plant,Arizona,West,Nuts,9657,8721,6.5,5483,85
+F011,Arizona Plant,Arizona,West,Candy Mix,11056,10042,5.89,10449,85
+F012,Michigan Plant,Michigan,MidWest,Chocolate,21317,15416,4.43,18141,85
+F012,Michigan Plant,Michigan,MidWest,Gummies,9921,4820,4.02,17793,85
+F012,Michigan Plant,Michigan,MidWest,Pretzels,16690,13295,3.64,20947,85
+F012,Michigan Plant,Michigan,MidWest,Nuts,13072,7686,3.69,6916,85
+F012,Michigan Plant,Michigan,MidWest,Candy Mix,9997,9625,3.75,6643,85
+F013,Virginia Plant,Virginia,South,Chocolate,23623,16506,6.18,10158,85
+F013,Virginia Plant,Virginia,South,Gummies,9863,7612,2.82,11089,85
+F013,Virginia Plant,Virginia,South,Pretzels,10245,8459,2.77,12707,85
+F013,Virginia Plant,Virginia,South,Nuts,21230,9394,6.27,13067,85
+F013,Virginia Plant,Virginia,South,Candy Mix,9302,8328,2.83,15366,85
+F014,New Jersey Plant,New Jersey,NorthEast,Chocolate,16544,9136,5.18,15295,85
+F014,New Jersey Plant,New Jersey,NorthEast,Gummies,15821,9888,4.08,14830,85
+F014,New Jersey Plant,New Jersey,NorthEast,Pretzels,22982,13223,6.22,7377,85
+F014,New Jersey Plant,New Jersey,NorthEast,Nuts,8305,6660,4.98,8276,85
+F014,New Jersey Plant,New Jersey,NorthEast,Candy Mix,10400,8043,3.35,13690,85
+F015,Washington Plant,Washington,West,Chocolate,12340,11964,3.9,7254,85
+F015,Washington Plant,Washington,West,Gummies,16004,11655,3.64,19358,85
+F015,Washington Plant,Washington,West,Pretzels,17912,16290,6.44,5256,85
+F015,Washington Plant,Washington,West,Nuts,17810,17101,2.91,9400,85
+F015,Washington Plant,Washington,West,Candy Mix,16666,7724,6.06,10093,85
+F016,Colorado Plant,Colorado,West,Chocolate,16924,10539,4.92,16235,85
+F016,Colorado Plant,Colorado,West,Gummies,14671,9459,4.52,13228,85
+F016,Colorado Plant,Colorado,West,Pretzels,9664,4138,5.04,14066,85
+F016,Colorado Plant,Colorado,West,Nuts,9444,3334,3.83,9286,85
+F016,Colorado Plant,Colorado,West,Candy Mix,16583,8451,5.46,19014,85
+F017,North Carolina Plant,North Carolina,South,Chocolate,8316,3826,2.8,9884,85
+F017,North Carolina Plant,North Carolina,South,Gummies,9180,6237,4.83,9852,85
+F017,North Carolina Plant,North Carolina,South,Pretzels,22083,9817,2.67,16948,85
+F017,North Carolina Plant,North Carolina,South,Nuts,9307,6188,3.34,13176,85
+F017,North Carolina Plant,North Carolina,South,Candy Mix,11368,6875,5.62,18316,85
+F018,Wisconsin Plant,Wisconsin,MidWest,Chocolate,13064,8450,5.96,10801,85
+F018,Wisconsin Plant,Wisconsin,MidWest,Gummies,21510,7934,3.22,15885,85
+F018,Wisconsin Plant,Wisconsin,MidWest,Pretzels,21491,20664,5.18,13131,85
+F018,Wisconsin Plant,Wisconsin,MidWest,Nuts,16742,8467,5.65,8542,85
+F018,Wisconsin Plant,Wisconsin,MidWest,Candy Mix,20535,7821,5.93,12288,85
+F019,Massachusetts Plant,Massachusetts,NorthEast,Chocolate,14539,12629,3.9,12457,85
+F019,Massachusetts Plant,Massachusetts,NorthEast,Gummies,15304,5743,5.14,18056,85
+F019,Massachusetts Plant,Massachusetts,NorthEast,Pretzels,18756,11128,5.96,14146,85
+F019,Massachusetts Plant,Massachusetts,NorthEast,Nuts,19506,17337,4.54,15851,85
+F019,Massachusetts Plant,Massachusetts,NorthEast,Candy Mix,8904,4060,6.01,13559,85
+F020,Oregon Plant,Oregon,West,Chocolate,13851,9196,2.65,19239,85
+F020,Oregon Plant,Oregon,West,Gummies,19327,18700,5.65,19299,85
+F020,Oregon Plant,Oregon,West,Pretzels,24758,10559,4.04,11228,85
+F020,Oregon Plant,Oregon,West,Nuts,16346,6448,5.34,5055,85
+F020,Oregon Plant,Oregon,West,Candy Mix,14456,11026,4.23,15819,85
